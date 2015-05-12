@@ -3,10 +3,45 @@
 Directories are numbered with indexes 1...6 according to the place in
 the plastic box, top to bottom, left to right.
 
-11-Joystick    | 21-Flame          | 31-RGB-LED     | 41-Hearbeat       | 51-Light-Cup         | 61-Hall-magnetic
-12-Relay       | 22-Linear-Hall    | 32-SMD-RGB     | 42-7-color-flash  | 52-Tilt-switch       | 62-Temp
-13-Big-sound   | 23-Touch          | 33-Two-color   | 43-Laser-emit     | 53-Ball-switch       | 63-Analog-temp
-14-Small-sound | 24-Digital-temp   | 34-Two-color   | 44-Button         | 54-Photoresistor     | 64-IR-emission
-15-Tracking    | 25-Buzzer         | 35-Reed-switch | 45-Shock          | 55-Temp-and-humidity | 65-IR-receiver
-16-Avoid       | 26-Passive-buzzer | 36-Mini-Reed   | 46-Rotary-encoder | 56-Analog-Hall       | 66-Tap-module, 67-Light-blocking
+* [11-Joystick]
+* [12-Relay]
+* [13-Big-sound]
+* [14-Small-sound]
+* [15-Tracking]
+* [16-Avoid]
 
+* [21-Flame]
+* [22-Linear-Hall]
+* [23-Touch]
+* [24-Digital-temp]
+* [25-Buzzer]
+* [26-Passive-buzzer]
+
+* [31-RGB-LED]
+* [32-SMD-RGB]
+* [33-Two-color]
+* [34-Two-color]
+* [35-Reed-switch]
+* [36-Mini-Reed]
+
+* [41-Hearbeat]
+* [42-7-color-flash]
+* [43-Laser-emit]
+* [44-Button]
+* [45-Shock]
+* [46-Rotary-encoder]
+
+* [51-Light-Cup]
+* [52-Tilt-switch]
+* [53-Ball-switch]
+* [54-Photoresistor]
+* [55-Temp-and-humidity]
+* [56-Analog-Hall]
+
+* [61-Hall-magnetic]
+* [62-Temp]
+* [63-Analog-temp]
+* [64-IR-emission]
+* [65-IR-receiver]
+* [66-Tap-module]
+* [67-Light-blocking]
