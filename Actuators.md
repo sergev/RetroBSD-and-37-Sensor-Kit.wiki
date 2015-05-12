@@ -1,1 +1,15 @@
-TODO
+# Actuators
+
+Not everything in the 37 kit is sensor.
+Some modules are actuators, like relay, buzzer, LED or laser transmitter.
+
+* [12 Relay](Relay)
+* [25 Buzzer](Buzzer)
+* [26 Passive buzzer](Passive-buzzer)
+* [31 RGB LED](RGB-LED)
+* [32 SMD RGB](RGB-LED)
+* [33 Two color](Two-color-LED)
+* [34 Two color](Two-color-LED)
+* [42 7 color flash](7-color-flash)
+* [43 Laser emit](Laser-emit)
+* [64 IR emission](IR-emission)
