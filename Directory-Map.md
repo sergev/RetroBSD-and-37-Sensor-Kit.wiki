@@ -11,4 +11,4 @@ the plastic box, top to bottom, left to right.
 14-Small-sound | 24-Digital-temp   | 34-Two-color   | 44-Button         | 54-Photoresistor     | 64-IR-emission
 15-Tracking    | 25-Buzzer         | 35-Reed-switch | 45-Shock          | 55-Temp-and-humidity | 65-IR-receiver
 16-Avoid       | 26-Passive-buzzer | 36-Mini-Reed   | 46-Rotary-encoder | 56-Analog-Hall       | 66-Tap-module, 67-Light-blocking
----------------|-------------------|----------------|-------------------|----------------------|---
+
