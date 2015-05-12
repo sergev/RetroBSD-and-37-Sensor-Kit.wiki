@@ -1,1 +1,6 @@
 ![](https://raw.githubusercontent.com/wiki/sergev/RetroBSD-and-37-Sensor-Kit/binaries/7-color-flash.jpg)
+
+The module contains a 7-color 5mm LED with a built-in chip that sequentially flashes each color quickly. 
+* LED model: YB-3120B4PNYG-PM 
+* Forward voltage: 2.5V - 6V 
+* Forward current: 40mA 
