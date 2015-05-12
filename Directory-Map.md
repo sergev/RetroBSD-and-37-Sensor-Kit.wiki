@@ -3,6 +3,7 @@
 Directories are numbered with indexes 1...6 according to the place in
 the plastic box, top to bottom, left to right.
 
+             X |                 X |              X |                 X |                    X | X
 ---------------|-------------------|----------------|-------------------|----------------------|---
 11-Joystick    | 21-Flame          | 31-RGB-LED     | 41-Hearbeat       | 51-Light-Cup         | 61-Hall-magnetic
 12-Relay       | 22-Linear-Hall    | 32-SMD-RGB     | 42-7-color-flash  | 52-Tilt-switch       | 62-Temp
