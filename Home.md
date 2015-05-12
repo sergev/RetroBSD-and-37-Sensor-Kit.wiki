@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/wiki/sergev/RetroBSD-and-37-Sensor-Kit/binaries/37-in-1-sensor-kit2.jpg)
+![](https://raw.githubusercontent.com/wiki/sergev/RetroBSD-and-37-Sensor-Kit/binaries/kit-index.jpg)
 
 Directories are numbered with indexes 1...6 according to the place in
 the plastic box, top to bottom, left to right.
