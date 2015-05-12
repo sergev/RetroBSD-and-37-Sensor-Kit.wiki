@@ -1,3 +1,7 @@
+![](https://raw.githubusercontent.com/wiki/sergev/RetroBSD-and-37-Sensor-Kit/binaries/two-color-led.jpg)
+
+![](https://raw.githubusercontent.com/wiki/sergev/RetroBSD-and-37-Sensor-Kit/binaries/two-color-led-small.jpg)
+
 Two-color LED example for RetroBSD on Olimex Duinomite board.
 LED module is connected to pins D0 and D1 pins of Duinomite board
 (signals RE0 and RE1 of pic32 chip).
