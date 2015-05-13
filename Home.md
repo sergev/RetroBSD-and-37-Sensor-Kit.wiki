@@ -3,6 +3,14 @@
 Directories are numbered with indexes 1...6 according to the place in
 the plastic box, top to bottom, left to right.
 
+Modules with completed examples:
+* [31. RGB LED](RGB-LED)
+* [32. SMD RGB LED](RGB-LED)
+* [33. Two color LED](Two-color-LED)
+* [34. Two color LED small](Two-color-LED)
+* [42. 7 color flash LED](7-color-flash)
+
+To do:
 * [11. Joystick](Joystick)
 * [12. Relay](Relay)
 * [13. Big sound](Big-sound)
@@ -15,14 +23,9 @@ the plastic box, top to bottom, left to right.
 * [24. Digital temp](Digital-temp)
 * [25. Active buzzer](Active-buzzer)
 * [26. Passive buzzer](Passive-buzzer)
-* [31. RGB LED](RGB-LED)
-* [32. SMD RGB LED](RGB-LED)
-* [33. Two color LED](Two-color-LED)
-* [34. Two color LED small](Two-color-LED)
 * [35. Reed switch](Reed-switch)
 * [36. Mini Reed](Mini-Reed)
 * [41. Hearbeat](Hearbeat)
-* [42. 7 color flash LED](7-color-flash)
 * [43. Laser diode](Laser-diode)
 * [44. Button](Button)
 * [45. Shock](Shock)
