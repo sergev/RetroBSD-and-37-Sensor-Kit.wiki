@@ -1,7 +1,9 @@
-5mm LED:
+Module with 5mm LED:
+
 ![](https://raw.githubusercontent.com/wiki/sergev/RetroBSD-and-37-Sensor-Kit/binaries/rgb-led.jpg)
 
-SMD LED:
+Module with SMD LED:
+
 ![](https://raw.githubusercontent.com/wiki/sergev/RetroBSD-and-37-Sensor-Kit/binaries/smd-rgb-led.jpg)
 
 RGB LED example for RetroBSD on Olimex Duinomite board.
