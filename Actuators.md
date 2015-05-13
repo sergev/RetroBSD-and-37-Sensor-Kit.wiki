@@ -11,5 +11,5 @@ Some modules are actuators, like relay, buzzer, LED or laser transmitter.
 * [33 Two color LED](Two-color-LED)
 * [34 Two color LED small](Two-color-LED)
 * [42 7 color flash LED](7-color-flash)
-* [43 Laser transmitter](Laser-emit)
+* [43 Laser transmitter](Laser-diode)
 * [64 IR emission](IR-emission)
