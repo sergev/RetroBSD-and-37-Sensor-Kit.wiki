@@ -4,7 +4,7 @@ Module with 5mm LED:
 
 Module with SMD LED:
 
-![](https://raw.githubusercontent.com/wiki/sergev/RetroBSD-and-37-Sensor-Kit/binaries/smd-rgb-led.jpg)
+![](https://raw.githubusercontent.com/wiki/sergev/RetroBSD-and-37-Sensor-Kit/binaries/smd-rgb.jpg)
 
 RGB LED example for RetroBSD on Olimex Duinomite board.
 LED module is connected to pins D7, D6 and D5 of Duinomite board
