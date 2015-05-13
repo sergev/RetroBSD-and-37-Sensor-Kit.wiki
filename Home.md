@@ -23,7 +23,7 @@ the plastic box, top to bottom, left to right.
 * [36 Mini Reed](Mini-Reed)
 * [41 Hearbeat](Hearbeat)
 * [42 7 color flash LED](7-color-flash)
-* [43 Laser emit](Laser-emit)
+* [43 Laser diode](Laser-diode)
 * [44 Button](Button)
 * [45 Shock](Shock)
 * [46 Rotary encoder](Rotary-encoder)
