@@ -8,7 +8,7 @@ the plastic box, top to bottom, left to right.
 * [13. Big sound](Big-sound)
 * [14. Small sound](Small-sound)
 * [15. Tracking](Tracking)
-* [16. Avoidance(Avoidance)
+* [16. Avoidance](Avoidance)
 * [21. Flame](Flame)
 * [22. Linear Hall](Linear-Hall)
 * [23. Touch](Touch)
