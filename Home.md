@@ -25,7 +25,7 @@ To do:
 * [26. Passive buzzer](Passive-buzzer)
 * [35. Reed switch](Reed-switch)
 * [36. Mini Reed](Mini-Reed)
-* [41. Hearbeat](Hearbeat)
+* [41. Heartbeat](Heartbeat)
 * [43. Laser diode](Laser-diode)
 * [44. Button](Button)
 * [45. Shock](Shock)
