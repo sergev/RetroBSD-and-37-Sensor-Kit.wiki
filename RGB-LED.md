@@ -1,5 +1,7 @@
 ![](https://raw.githubusercontent.com/wiki/sergev/RetroBSD-and-37-Sensor-Kit/binaries/rgb-led.jpg)
 
+![](https://raw.githubusercontent.com/wiki/sergev/RetroBSD-and-37-Sensor-Kit/binaries/smd-rgb-led.jpg)
+
 RGB LED example for RetroBSD on Olimex Duinomite board.
 LED module is connected to pins D7, D6 and D5 of Duinomite board
 (signals RE5, RE6 and RE7 of pic32 chip).
