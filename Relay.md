@@ -15,9 +15,8 @@ echo ---------------0 > /dev/porte
 
 while :
 do
-    # Poll button at RD8 (active low)
+    # Poll button (active low)
     read portd < /dev/portd
-
     if [ $portd = "-------0--------" ]
     then
         # Switch relay on
