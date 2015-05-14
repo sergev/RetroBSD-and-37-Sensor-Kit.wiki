@@ -17,14 +17,16 @@ while :
 do
     # Poll button (active low)
     read portd < /dev/portd
-    if [ $portd = "-------0--------" ]
-    then
+    case $portd in
+    ???????0????????)
         # Switch relay on
         echo ---------------1 > /dev/porte
-    else
+        ;;
+    ???????1????????)
         # Switch relay off
         echo ---------------0 > /dev/porte
-    fi
+        ;;
+    esac
 done
 ```
 
