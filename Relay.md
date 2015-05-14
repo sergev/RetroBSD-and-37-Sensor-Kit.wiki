@@ -15,7 +15,9 @@ echo ---------------0 > /dev/porte
 
 while :
 do
-    if [ `cat /dev/portd` = "-------0--------" ]
+    read portd < /dev/portd
+
+    if [ $portd = "-------0--------" ]
     then
         echo ---------------1 > /dev/porte
     else
