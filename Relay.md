@@ -4,6 +4,26 @@
 
 ![](https://raw.githubusercontent.com/wiki/sergev/RetroBSD-and-37-Sensor-Kit/binaries/relay-signals.jpg)
 
+# Shell example
+Activate relay when the user button is pressed.
+
+```
+# Set signal RD8 as input, RE0 as output.
+echo -------i-------- > /dev/confd
+echo ---------------o > /dev/confe
+echo ---------------0 > /dev/porte
+
+while :
+do
+    if [ `cat /dev/portd` = "-------0--------" ]
+    then
+        echo ---------------1 > /dev/porte
+    else
+        echo ---------------0 > /dev/porte
+    fi
+done
+```
+
 # C example
 
 ```
