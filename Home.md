@@ -4,6 +4,7 @@ Directories are numbered with indexes 1...6 according to the place in
 the plastic box, top to bottom, left to right.
 
 Modules with completed examples:
+* [12. Relay](Relay)
 * [31. RGB LED](RGB-LED)
 * [32. SMD RGB LED](RGB-LED)
 * [33. Two color LED](Two-color-LED)
@@ -12,7 +13,6 @@ Modules with completed examples:
 
 To do:
 * [11. Joystick](Joystick)
-* [12. Relay](Relay)
 * [13. Big sound](Big-sound)
 * [14. Small sound](Small-sound)
 * [15. Tracking](Tracking)
