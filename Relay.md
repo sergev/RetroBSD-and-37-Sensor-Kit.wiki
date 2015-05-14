@@ -30,7 +30,8 @@ int main()
         return -1;
     }
 
-    /* Configure pins as output. */
+    /* Configure pins. */
+    ioctl(fd, GPIO_PORTD | GPIO_CONFIN, MASK_BUTTON);
     ioctl(fd, GPIO_PORTE | GPIO_CONFOUT, MASK_D0);
     ioctl(fd, GPIO_PORTE | GPIO_CLEAR, MASK_D0);
 
