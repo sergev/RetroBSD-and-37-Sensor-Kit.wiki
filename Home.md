@@ -3,13 +3,14 @@
 Directories are numbered with indexes 1...6 according to the place in
 the plastic box, top to bottom, left to right.
 
-Modules with completed examples:
+Modules with examples:
 * [12. Relay](Relay)
 * [31. RGB LED](RGB-LED)
 * [32. SMD RGB LED](RGB-LED)
 * [33. Two color LED](Two-color-LED)
 * [34. Two color LED small](Two-color-LED)
 * [42. 7 color flash LED](7-color-flash)
+* [43. Laser diode](Laser-diode)
 
 To do:
 * [11. Joystick](Joystick)
@@ -26,7 +27,6 @@ To do:
 * [35. Reed switch](Reed-switch)
 * [36. Mini Reed](Mini-Reed)
 * [41. Heartbeat](Heartbeat)
-* [43. Laser diode](Laser-diode)
 * [44. Button](Button)
 * [45. Shock](Shock)
 * [46. Rotary encoder](Rotary-encoder)
