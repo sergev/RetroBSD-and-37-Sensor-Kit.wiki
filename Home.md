@@ -5,6 +5,8 @@ the plastic box, top to bottom, left to right.
 
 Modules with examples:
 * [12. Relay](Relay)
+* [25. Active buzzer](Active-buzzer)
+* [26. Passive buzzer](Passive-buzzer)
 * [31. RGB LED](RGB-LED)
 * [32. SMD RGB LED](RGB-LED)
 * [33. Two color LED](Two-color-LED)
@@ -22,8 +24,6 @@ To do:
 * [22. Linear Hall](Linear-Hall)
 * [23. Touch](Touch)
 * [24. Digital temp](Digital-temp)
-* [25. Active buzzer](Active-buzzer)
-* [26. Passive buzzer](Passive-buzzer)
 * [35. Reed switch](Reed-switch)
 * [36. Mini Reed](Mini-Reed)
 * [41. Heartbeat](Heartbeat)
