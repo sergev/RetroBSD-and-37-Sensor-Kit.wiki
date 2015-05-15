@@ -1,4 +1,4 @@
-Module with 5mm LED:
+This is a module with 5mm three-color LED that can produce any color you want by combing different intensities of Red, Blue and Green.
 
 ![](https://raw.githubusercontent.com/wiki/sergev/RetroBSD-and-37-Sensor-Kit/binaries/rgb-led.jpg)
 
