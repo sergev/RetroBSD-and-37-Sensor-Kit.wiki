@@ -13,6 +13,7 @@ Modules with examples:
 * [34. Two color LED small](Two-color-LED)
 * [42. 7 color flash LED](7-color-flash)
 * [43. Laser diode](Laser-diode)
+* [64. IR emission](IR-emission)
 
 To do:
 * [11. Joystick](Joystick)
@@ -39,7 +40,6 @@ To do:
 * [61. Hall magnetic](Hall-magnetic)
 * [62. Temp](Temp)
 * [63. Analog temp](Analog-temp)
-* [64. IR emission](IR-emission)
 * [65. IR receiver](IR-receiver)
 * [66. Tap module](Tap-module)
 * [67. Light blocking](Light-blocking)
