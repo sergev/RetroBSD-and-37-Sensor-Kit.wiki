@@ -1,3 +1,5 @@
+This is a relay module with one normally open and one normally closed contacts. It can be used to controls home appliances up to 220V AC or DC, 10A.
+
 ![](https://raw.githubusercontent.com/wiki/sergev/RetroBSD-and-37-Sensor-Kit/binaries/relay.jpg)
 
 # Connection
