@@ -2,7 +2,11 @@
 
 # Connection
 
-![](https://raw.githubusercontent.com/wiki/sergev/RetroBSD-and-37-Sensor-Kit/binaries/buzzer-signals.jpg)
+ Pin     | Description
+---------|--------------
+ "S"     | Ground
+ Central | Not connected
+ "-"     | +5V or +3.3V
 
 # Shell example
 Activate buzzer when the user button is pressed.

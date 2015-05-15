@@ -9,11 +9,11 @@ flashes each color in turn. Color pattern is repeated in about 15 seconds.
 
 ### Connection
 
- Pin    | Description
---------|--------------
- "-"    | Not connected
- Middle | Ground
- "S"    | +5V or +3.3V
+ Pin     | Description
+---------|--------------
+ "S"     | +5V or +3.3V
+ Central | Ground
+ "-"     | Not connected
 
 Assume LED module is connected to pin D2 of Duinomite board.
 This corresponds to signal RE2 on pic32 chip.
