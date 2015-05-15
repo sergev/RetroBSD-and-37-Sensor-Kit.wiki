@@ -1,3 +1,5 @@
+This is an active buzzer. It produces a sound when power is applied.
+
 ![](https://raw.githubusercontent.com/wiki/sergev/RetroBSD-and-37-Sensor-Kit/binaries/buzzer.jpg)
 
 # Connection
