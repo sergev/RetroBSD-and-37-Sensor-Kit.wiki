@@ -1,3 +1,5 @@
+This is a two-color LED module.
+
 ![](https://raw.githubusercontent.com/wiki/sergev/RetroBSD-and-37-Sensor-Kit/binaries/two-color-led.jpg)
 
 ![](https://raw.githubusercontent.com/wiki/sergev/RetroBSD-and-37-Sensor-Kit/binaries/two-color-led-small.jpg)
