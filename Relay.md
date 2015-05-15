@@ -4,6 +4,8 @@
 
 ![](https://raw.githubusercontent.com/wiki/sergev/RetroBSD-and-37-Sensor-Kit/binaries/relay-signals.jpg)
 
+Seems like the relay works fine from +3.3V power source.
+
 # Shell example
 Activate relay when the user button is pressed.
 
