@@ -1,3 +1,5 @@
+This is a passive buzzer. The microcontroller mush supply a signal of desired frequency to produce a sound.
+
 ![](https://raw.githubusercontent.com/wiki/sergev/RetroBSD-and-37-Sensor-Kit/binaries/passive-buzzer.jpg)
 
 # Connection
