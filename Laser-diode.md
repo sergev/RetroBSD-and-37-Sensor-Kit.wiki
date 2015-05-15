@@ -1,3 +1,5 @@
+This is a laser emitter diode. The working voltage is 5V, with a wavelength of 650nm.
+
 ![](https://raw.githubusercontent.com/wiki/sergev/RetroBSD-and-37-Sensor-Kit/binaries/laser-emit.jpg)
 
 # Connection
