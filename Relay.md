@@ -77,3 +77,9 @@ int main()
     return 0;
 }
 ```
+
+To compile and run this program, use:
+```
+# cc relay.c -o relay
+# ./relay
+```
