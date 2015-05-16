@@ -4,6 +4,7 @@ Directories are numbered with indexes 1...6 according to the place in
 the plastic box, top to bottom, left to right.
 
 Modules with examples:
+* [11. Joystick](Joystick)
 * [12. Relay](Relay)
 * [25. Active buzzer](Active-buzzer)
 * [26. Passive buzzer](Passive-buzzer)
@@ -16,7 +17,6 @@ Modules with examples:
 * [64. IR emission](IR-emission)
 
 To do:
-* [11. Joystick](Joystick)
 * [13. Big sound](Big-sound)
 * [14. Small sound](Small-sound)
 * [15. Tracking](Tracking)
